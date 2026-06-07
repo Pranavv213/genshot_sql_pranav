@@ -1,6 +1,6 @@
 Metadata-Version: 2.4
 Name: genshot_sql_pranav
-Version: 0.1.0
+Version: 0.1.1
 Summary: A CLI tool to generate SQL project boilerplate
 Author-email: Pranav Verma <quantumworld394@gmail.com>
 Requires-Python: >=3.8
