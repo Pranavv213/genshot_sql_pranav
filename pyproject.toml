@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "genshot_sql_pranav"
+version = "0.1.0"
+description = "A CLI tool to generate SQL project boilerplate"
+authors = [
+  { name="Pranav Verma", email="quantumworld394@gmail.com" }
+]
+requires-python = ">=3.8"
+
+dependencies = []
+
+[project.scripts]
+genshot_sql = "genshot_sql.cli:main"

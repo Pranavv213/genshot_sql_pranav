@@ -1,0 +1,9 @@
+pyproject.toml
+src/genshot_sql/__init__.py
+src/genshot_sql/cli.py
+src/genshot_sql/generator.py
+src/genshot_sql_pranav.egg-info/PKG-INFO
+src/genshot_sql_pranav.egg-info/SOURCES.txt
+src/genshot_sql_pranav.egg-info/dependency_links.txt
+src/genshot_sql_pranav.egg-info/entry_points.txt
+src/genshot_sql_pranav.egg-info/top_level.txt

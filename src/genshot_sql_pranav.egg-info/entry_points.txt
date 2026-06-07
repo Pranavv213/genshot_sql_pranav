@@ -1,0 +1,2 @@
+[console_scripts]
+genshot_sql = genshot_sql.cli:main
